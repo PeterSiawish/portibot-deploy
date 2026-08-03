@@ -1,0 +1,46 @@
+{
+  "technical_skills": {
+    "languages": ["JavaScript", "TypeScript", "HTML5", "CSS3"],
+    "frameworks": ["React", "Next.js", "Vue.js"],
+    "libraries": ["Axios", "Bootstrap", "Tailwind CSS"],
+    "databases": [],
+    "tools_platforms": [
+      "Git",
+      "GitHub",
+      "Browser Developer Tools",
+      "CI/CD basics"
+    ],
+    "concepts": [
+      "Responsive design and mobile-first development",
+      "Cross-browser compatibility",
+      "Accessibility (WCAG basics)",
+      "DOM manipulation and event handling",
+      "API integration using REST",
+      "Component-based architecture",
+      "Basic state management concepts",
+      "Debugging and performance optimisation in the browser",
+      "Version control using Git",
+      "Basic understanding of HTTP and web requests"
+    ]
+  },
+  "soft_skills": [
+    "Effective communication within cross-functional teams",
+    "Collaboration with designers and backend developers",
+    "Problem-solving and debugging mindset",
+    "Willingness to learn and adapt to new technologies",
+    "Attention to detail in UI implementation",
+    "Time management and ability to meet deadlines"
+  ],
+  "responsibilities": [
+    "Develop responsive and user-friendly interfaces using modern JavaScript frameworks",
+    "Translate UI/UX designs into functional web pages",
+    "Integrate frontend components with backend APIs",
+    "Write clean, maintainable, and reusable code",
+    "Debug and fix UI issues across different browsers and devices",
+    "Collaborate with designers and developers to deliver features",
+    "Participate in code reviews and apply feedback",
+    "Test frontend functionality and ensure basic quality standards",
+    "Use Git for version control and team collaboration",
+    "Continuously learn and improve frontend development skills"
+  ]
+}
